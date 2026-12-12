@@ -4,4 +4,4 @@ version = 4
 
 [[package]]
 name = "pkm_myelin_core"
-version = "1.0.1"
+version = "1.0.2"

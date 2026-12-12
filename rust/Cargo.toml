@@ -1,6 +1,6 @@
 [package]
 name = "pkm_myelin_core"
-version = "1.0.1"
+version = "1.0.2"
 edition = "2021"
 license = "MIT"
 description = "Pure Safe Rust core for PKM mark-and-sweep GC, Ebbinghaus decay scoring, Hebbian myelin weights, and active-recall gating."

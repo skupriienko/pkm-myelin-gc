@@ -220,7 +220,8 @@ def update_myelin_weights(
         dst = _normalize_note_id(dst_raw) if isinstance(dst_raw, str) else ""
         if not src or not dst:
             continue
-        w = _clamp(_as_float(item.get("weight")) if _as_float(item.get("weight")) is not None else 0.5, 0.0, 1.0)
+        raw_w = _as_float(item.get("weight"))
+        w = _clamp(raw_w if raw_w is not None else 0.5, 0.0, 1.0)
         edge_map[(src, dst)] = w
 
     traversed: set[tuple[str, str]] = set()
